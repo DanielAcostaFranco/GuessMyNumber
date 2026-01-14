@@ -1,5 +1,3 @@
-This is a professional README.md structure for your Guess My Number game. It highlights the features, technical implementation, and how a user can get started.
-
 🎲 Guess My Number!
 A fun, interactive web-based logic game where players try to guess a secret number between 1 and 20. This project demonstrates core JavaScript DOM manipulation techniques, event handling, and game state management.
 
